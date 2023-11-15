@@ -15,4 +15,4 @@
 - 箇条書き2
 - 箇条書き3
 
-[N予備校](nnn.ed.nico)
+[N予備校](https://nnn.ed.nico)
